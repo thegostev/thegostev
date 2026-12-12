@@ -3,6 +3,7 @@ Currently solving: CI/CD for AI agents and SWE's. Prod-grade AI-assisted SDLC I'
 
 When having free time, I'm building useful **tools**, here they are:
 - 🐦‍⬛ **familiar** [active use] Dev agent for Linear based on Ollama.
+- 🌙 **nightly** [active use] Dev agent that implements ready tickets over a night shift.
 - 🗣️ **superwhisper-obsidian-wf** [active use] A way of journaling while walking: voice to Obsidian notes stored locally. 
 - 🎙️ **spotify-transcriber** [active use] Turning a podcast I liked (usually when in a gym) into an Obsidian note.
 - 🪚 **playwright-wrapper-by-gostev** [sporadic use] web crawl and scraping tool for agents.
