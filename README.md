@@ -17,6 +17,6 @@ When having free time, I'm building useful **tools**, here they are:
 - 🤖 **go-kubernetes-controllers** [stored] Reusable working skeleton of a Kubernetes controller written in Go.
 - 📄 **k8s_yaml_manifests** [stored] Reusable manifests for Kubernetes setup.
 
-When running code produces the actual outcome in a real world e.g. helps you learn the language and pass TELC B1/B2 exam - that's what I'm after: 
+When running code produces the actual outcome in a real world e.g. helps you learn the language and pass TELC B1/B2 exam - that's what I'm after. In another words: 
 - Products that do the real job.
 - Tools and workflows that are reliable and take a part of your workload.
